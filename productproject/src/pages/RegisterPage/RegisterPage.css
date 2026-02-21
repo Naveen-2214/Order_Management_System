@@ -1,0 +1,81 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login-form {
+  width: 320px;
+  border: 1px solid #e0e0e0;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+.login-form h2 {
+  margin: 0 0 12px 0;
+}
+
+.login-form label {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.login-form input,
+.login-form select {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  box-sizing: border-box;
+}
+
+.login-form button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 10px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.login-error {
+  background: #ffe6e6;
+  color: #900;
+  padding: 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.error-message {
+    background-color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    padding: 6px;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .login-page {
+    padding: 20px;
+  }
+  .login-form {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+
+/* Tablet responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .login-form {
+    width: 400px;
+  }
+}
